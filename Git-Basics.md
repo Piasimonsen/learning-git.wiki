@@ -3,9 +3,13 @@ is a version control system (VCS), alternatives are CVS, SVN, . Git works with d
 
 **3 STATES (OR 4 OR 5)**
 There are three local states of the project and one remote state: 
+
 1. Working Copy _Where you make the code changes_
+
 2. Staging/Index _Where you add our changes that you intend to add to the repository, everything on staging will be committed as one change sets_
+
 3. Local Repository _A full history of the project with all previous changes_ 
+
 4. Remote Repository _Can e.g. be located on Github, which makes it easier to collaborate on a project_
 5. Stash
 
