@@ -18,5 +18,6 @@
 * Pull-Request
 * Merge/Squash Merge
 * Rebase
+* Fork
 
- 
+
