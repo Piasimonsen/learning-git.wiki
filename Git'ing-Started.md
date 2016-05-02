@@ -1,5 +1,7 @@
 Download + Install - https://git-scm.com/downloads
+
 Learning Git with Githug (game)  - https://github.com/Gazler/githug
+
 Learning Github - https://guides.github.com/activities/hello-world/ 
  
 **Unix Command Examples:**
