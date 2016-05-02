@@ -13,5 +13,8 @@ Learning Github - https://guides.github.com/activities/hello-world/
 * git init [folder] || Start letting Git to track a project
 * git config --global user.name <name> || Signing in with your Git user
 * git config --global user.email <email> || Signing in with your Git email
-* git add/commit/push [file/folder] || Move files and folders from one place to another
-* git clone/pull/checkout {file/folder} || Get files and folders from somewhere  
+* git add [file/folder] || to Staging/Index
+* git commit -m "<message>" || Commits everything in staging to local Repository
+* git push [file/folder] || Push from local to remote Repository
+* git clone [URL] [optional: folder] || Clone Remote ot local 
+* pull/checkout {file/folder} || Get files and folders from somewhere  
