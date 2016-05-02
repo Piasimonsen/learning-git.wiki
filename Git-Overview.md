@@ -6,18 +6,19 @@
 * Github
 
 **5 States**
+* Remote Repository
+* Local Repository
 * Working Copy
 * Staging/Index
-* Local Repository
-* Remote Repository
 * Stash
 
 **Workflow**
+* Fork
 * Pointers 
 * Branches
 * Pull-Request
 * Merge/Squash Merge
 * Rebase
-* Fork
+
 
 
